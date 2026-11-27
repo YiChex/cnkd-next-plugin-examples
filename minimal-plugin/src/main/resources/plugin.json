@@ -1,0 +1,12 @@
+{
+  "$schema": "../../../../plugin-v2.schema.json",
+  "apiVersion": 2,
+  "name": "CNKD Minimal Plugin",
+  "internalName": "example.minimal",
+  "author": "CNKD NEXT",
+  "main": "net.cnkd.example.MinimalPlugin",
+  "description": "Minimal V2 plugin that registers one player command.",
+  "version": "1.0.0",
+  "supportedVersions": ">= 1.3.0",
+  "capabilities": ["player-commands"]
+}
