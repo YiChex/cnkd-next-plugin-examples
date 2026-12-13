@@ -37,3 +37,5 @@ Release ZIPs, Gradle output, local engine binaries, and instance data stay outsi
 ## API boundary
 
 V2 plugins run as trusted code in the server JVM. They are restart-loaded and must use only declared public API capabilities. This minimal sample does not access player state, native units, raw packets, or game command interception.
+
+<!-- pr-shared smoke test -->
